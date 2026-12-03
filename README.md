@@ -1,45 +1,47 @@
-## Lakshitha P
+<h1 align="center">Hi, I'm Lakshitha</h1>
+<h3 align="center">Computer Science (Data Science) student | Machine Learning | Computer Vision | NLP</h3>
 
-Computer Science (Data Science) student at Dayananda Sagar Academy of Technology and Management.
-I work on machine learning, computer vision and NLP, and I like taking a project all the way: from collecting and cleaning the data to training the model to a working app someone can use.
+<p align="center">
+  <a href="https://www.linkedin.com/in/lakshitha-p-52728137a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lakshi0819@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-Previously an **AI Data Analytics Intern at InAmigos (NGO)**, where I researched AI tools the NGO could adopt and organised data for its day-to-day operations and reporting.
+---
 
-[LinkedIn](https://www.linkedin.com/in/lakshitha-p-52728137a) &nbsp;|&nbsp; [Email](mailto:lakshi0819@gmail.com)
+### About me
 
-<br>
+- B.E. in Computer Science Engineering (Data Science) at **Dayananda Sagar Academy of Technology and Management** (2023 – present), CGPA 8.29
+- Former **AI Data Analytics Intern** at InAmigos (NGO), where I researched AI tools for the NGO's workflows and organised data for reporting
+- Interested in **Machine Learning, Computer Vision, NLP and Data Analytics**
+- I like building end-to-end projects, from data collection and model training to a working app
+- Reach me at **lakshi0819@gmail.com**
 
-### Things I've built
+---
 
-**[Real-Time Weapon Detection](https://github.com/lakshi008/Real-Time-weapon-detection)**
-A surveillance console that detects guns and knives in a live camera feed and links them to the people holding them. I merged three Roboflow datasets (about 10,000 images, 28 messy labels cleaned into 3 classes) and fine-tuned YOLOv8s. On validation it reached 89.4% mAP50 for guns and 75.1% for knives. A second YOLO model detects people, and OpenVINO makes it run in real time on a CPU. Confirmed detections sound an alarm and are logged with evidence snapshots.
-<sub>YOLOv8 · PyTorch · OpenCV · OpenVINO · Flask · SQLite</sub>
+### Featured projects
 
-**[SkillMatch](https://github.com/lakshi008/SkillMatch)**
-A job-matching platform for tech roles. It collects jobs daily from 4 public APIs, removes duplicates, and extracts skills using NLP over a 204-skill taxonomy. It then matches the jobs to your resume, showing which skills you're missing and the one to learn first. Results are ranked with LightGBM and evaluated with NDCG/MRR. It's deployed with Docker and covered by 42 automated tests.
-<sub>Python · FastAPI · spaCy · LightGBM · Next.js · Docker</sub>
+| Project | What it does | Tech |
+|---|---|---|
+| [**Real-Time Weapon Detection**](https://github.com/lakshi008/Real-Time-weapon-detection) | Detects guns and knives in live camera feeds and links them to people. Includes an alarm and incident history. Gun: 89.4% mAP50, 90.9% precision. Knife: 75.1% mAP50 | YOLOv8, PyTorch, OpenCV, OpenVINO, Flask |
+| [**SkillMatch**](https://github.com/lakshi008/SkillMatch) | Collects tech jobs daily from 4 public APIs, extracts skills using a 204-skill taxonomy, and matches jobs to a resume, showing missing skills. Ranked with LightGBM and evaluated with NDCG/MRR | Python, FastAPI, spaCy, LightGBM, Next.js, Docker |
+| **Startup Investment Clustering Dashboard** | Groups startups by funding, stage, sector and location using K-Means (with silhouette-based cluster selection and PCA), shown in an interactive dashboard | Python, Scikit-learn, Pandas |
+| **Automated Mini Data Catalog** | Extracts metadata, discovers schemas and profiles data across 50+ tables, with a searchable dashboard | FastAPI, React, PostgreSQL, Snowflake |
 
-**Startup Investment Clustering Dashboard**
-Groups startups by funding, stage, sector and location using K-Means, with silhouette-based selection of the cluster count and PCA visualisation. An interactive dashboard shows each cluster with a lift-based label describing what makes it distinct.
-<sub>Python · Scikit-learn · Pandas</sub>
+---
 
-**Automated Mini Data Catalog**
-Extracts metadata, discovers schemas and profiles data across 50+ datasets and tables, then generates summaries and semantic tags in a searchable dashboard for technical and business users.
-<sub>FastAPI · React · PostgreSQL · Snowflake</sub>
+### Tech stack
 
-<br>
-
-### Toolkit
-
-| | |
+| Area | Tools |
 |---|---|
-| **Languages** | Python, SQL, C++, R |
-| **Machine learning** | PyTorch, Scikit-learn, Computer Vision, NLP, Deep Learning, LLMs, Generative AI |
-| **Data** | Pandas, NumPy, PostgreSQL, Snowflake, EDA, Matplotlib, Seaborn, Power BI, Tableau |
-| **Building & shipping** | FastAPI, Flask, Streamlit, Docker, REST APIs, Git, Linux |
+| **Languages & databases** | Python, SQL, C++, R, PostgreSQL |
+| **Machine learning & AI** | PyTorch, Scikit-learn, OpenCV, YOLOv8, spaCy, Deep Learning, NLP, Computer Vision, LLMs, Generative AI |
+| **Data & visualisation** | Pandas, NumPy, Matplotlib, Seaborn, Power BI, Tableau, Exploratory Data Analysis |
+| **Tools & frameworks** | FastAPI, Flask, Streamlit, Docker, Git, Jupyter, Linux, REST APIs |
 
-<br>
+---
 
 ### Certifications
 
-AWS Certified Cloud Practitioner (2026) &nbsp;|&nbsp; SAP Business Data Cloud (2026) &nbsp;|&nbsp; Oracle Agentic AI Foundations Associate (2026)
+- **AWS Certified Cloud Practitioner**, Amazon Web Services (2026)
+- **SAP Business Data Cloud**, SAP (2026)
+- **Oracle Agentic AI Foundations Associate**, Oracle MyLearn (2026)
