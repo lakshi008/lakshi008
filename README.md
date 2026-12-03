@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Lakshitha</h1>
-<h3 align="center">Computer Science (Data Science) student | Machine Learning | Computer Vision | NLP</h3>
+<h2 align="center">Hi, I'm Lakshitha P</h2>
+<p align="center">Computer Science (Data Science) student | Data Science | Machine Learning | AI</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lakshitha-p-52728137a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -8,40 +8,38 @@
 
 ---
 
-### About me
+I'm a B.E. student in Computer Science Engineering (Data Science) at Dayananda Sagar Academy of Technology and Management.
+I'm interested in data science, machine learning and AI. I enjoy working with real data, finding patterns in it, and building models and tools that turn it into useful decisions, from ranking systems and clustering pipelines to AI-powered applications.
 
-- B.E. in Computer Science Engineering (Data Science) at **Dayananda Sagar Academy of Technology and Management** (2023 – present), CGPA 8.29
-- Former **AI Data Analytics Intern** at InAmigos (NGO), where I researched AI tools for the NGO's workflows and organised data for reporting
-- Interested in **Machine Learning, Computer Vision, NLP and Data Analytics**
-- I like building end-to-end projects, from data collection and model training to a working app
-- Reach me at **lakshi0819@gmail.com**
+I like learning new technologies, solving practical problems, and writing clear documentation so others can understand and use what I build.
 
----
+### What I focus on
+- **Data science:** data cleaning, exploratory analysis, feature engineering, statistical summaries and visualisation
+- **Machine learning:** supervised and unsupervised models, ranking, clustering, and evaluation with proper metrics (NDCG, MRR, silhouette, mAP)
+- **AI and NLP:** extracting information from text, LLMs and generative AI, and building intelligent matching and recommendation systems
+- **Data engineering:** data pipelines, metadata and schema discovery, data profiling, PostgreSQL and Snowflake
+- **Putting ML to use:** wrapping models in APIs, dashboards and web apps, and packaging them with Docker
+
+### Skills
+**Languages:** Python · SQL · R · C++
+**Data Science:** Pandas · NumPy · Exploratory Data Analysis · Feature Engineering · Statistics · Matplotlib · Seaborn · Power BI · Tableau
+**Machine Learning & AI:** Scikit-learn · LightGBM · PyTorch · Deep Learning · NLP · spaCy · LLMs · Generative AI
+**Databases:** PostgreSQL · Snowflake
+**Backend & Tools:** FastAPI · Flask · Streamlit · Docker · REST APIs · Git & GitHub · Linux · Jupyter
 
 ### Featured projects
 
-| Project | What it does | Tech |
+| Project | What it is | Built with |
 |---|---|---|
-| [**Real-Time Weapon Detection**](https://github.com/lakshi008/Real-Time-weapon-detection) | Detects guns and knives in live camera feeds and links them to people. Includes an alarm and incident history. Gun: 89.4% mAP50, 90.9% precision. Knife: 75.1% mAP50 | YOLOv8, PyTorch, OpenCV, OpenVINO, Flask |
-| [**SkillMatch**](https://github.com/lakshi008/SkillMatch) | Collects tech jobs daily from 4 public APIs, extracts skills using a 204-skill taxonomy, and matches jobs to a resume, showing missing skills. Ranked with LightGBM and evaluated with NDCG/MRR | Python, FastAPI, spaCy, LightGBM, Next.js, Docker |
-| **Startup Investment Clustering Dashboard** | Groups startups by funding, stage, sector and location using K-Means (with silhouette-based cluster selection and PCA), shown in an interactive dashboard | Python, Scikit-learn, Pandas |
-| **Automated Mini Data Catalog** | Extracts metadata, discovers schemas and profiles data across 50+ tables, with a searchable dashboard | FastAPI, React, PostgreSQL, Snowflake |
-
----
-
-### Tech stack
-
-| Area | Tools |
-|---|---|
-| **Languages & databases** | Python, SQL, C++, R, PostgreSQL |
-| **Machine learning & AI** | PyTorch, Scikit-learn, OpenCV, YOLOv8, spaCy, Deep Learning, NLP, Computer Vision, LLMs, Generative AI |
-| **Data & visualisation** | Pandas, NumPy, Matplotlib, Seaborn, Power BI, Tableau, Exploratory Data Analysis |
-| **Tools & frameworks** | FastAPI, Flask, Streamlit, Docker, Git, Jupyter, Linux, REST APIs |
-
----
+| [SkillMatch](https://github.com/lakshi008/SkillMatch) | Tech job matching platform. Collects jobs daily from 4 public APIs, removes duplicates, and extracts skills with NLP over a 204-skill taxonomy. Matches jobs to your resume and shows which skills you're missing and which one to learn next. Ranked with LightGBM, evaluated with NDCG/MRR, with 42 automated tests | Python, FastAPI, spaCy, LightGBM, Next.js, Docker |
+| [Real-Time Weapon Detection](https://github.com/lakshi008/Real-Time-weapon-detection) | Fine-tuned a YOLOv8s deep learning model on about 10,000 images merged from three datasets (89.4% mAP50 on guns, 75.1% on knives). Built it into a live monitoring system with alerts and a searchable incident history | YOLOv8, PyTorch, OpenCV, Flask, SQLite |
+| Startup Investment Clustering Dashboard | Unsupervised ML pipeline that groups startups by funding, stage, sector and location. Chooses the number of clusters by silhouette score, shows them with PCA, and labels what makes each group stand out in an interactive dashboard | Python, Scikit-learn, Pandas, K-Means, PCA |
+| Automated Mini Data Catalog | Automatically discovers schemas, extracts metadata and profiles data across 50+ datasets and tables. Generates summaries and semantic tags in a searchable dashboard for technical and business users | FastAPI, React, PostgreSQL, Snowflake |
 
 ### Certifications
+- AWS Certified Cloud Practitioner, Amazon Web Services
+- SAP Business Data Cloud, SAP
+- Oracle Agentic AI Foundations Associate, Oracle MyLearn
 
-- **AWS Certified Cloud Practitioner**, Amazon Web Services (2026)
-- **SAP Business Data Cloud**, SAP (2026)
-- **Oracle Agentic AI Foundations Associate**, Oracle MyLearn (2026)
+### Connect
+I'm always happy to talk about data science, machine learning or project ideas. Reach out on [LinkedIn](https://www.linkedin.com/in/lakshitha-p-52728137a) or at [lakshi0819@gmail.com](mailto:lakshi0819@gmail.com).
